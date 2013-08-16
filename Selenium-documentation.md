@@ -27,6 +27,9 @@ I am trying to move the first element of a list greater or equal to 2 to the end
         ac.click_and_hold(t).perform()
         ac.move_by_offset(0,110).perform()
         t.click()
+*         ac.click_and_hold(s).perform()
+        ac.move_to_element(t).perform()
+        s.click()
 * ### Various other combinations on Windows and Ubuntu VMs and using both Chrome and Firefox combos with both versions of selenium library
 
 
