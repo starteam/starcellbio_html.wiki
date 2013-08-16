@@ -19,4 +19,11 @@ I am trying to move the first element of a list greater or equal to 2 to the end
 * ac.drag_and_drop_by_offset(s, 0,110).perform()
 * javascript using execute_script 
 * use ui-sortable-helper and ui-sortable-placeholder to refer to s and t elements 
-
+*         ac.click_and_hold(s).perform()
+        ac.move_by_offset(0,200).perform()
+        targets = self.driver.find_elements_by_class_name('ui-sortable-placeholder')
+        self.driver.execute_script("var t = document.getElementsByClassName('ui-sortable-placeholder')[0]; t.textContent = 'target'; t.style.visibility = 'visible';")
+        t = targets[0]
+        ac.click_and_hold(t).perform()
+        ac.move_by_offset(0,110).perform()
+        t.click()
