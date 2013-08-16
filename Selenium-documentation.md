@@ -5,7 +5,7 @@
 
 
 
-# Mechanics of Sortable (required info for Selenium sortable testing)
+### Mechanics of Sortable (required info for Selenium sortable testing)
 * A sortable list is classified with ui-sortable in tag. When an element is clicked and moved any amount of pixels in a sortable list, an automatic ui-sortable-placeholder, with no information and hidden visibility. While visually you are moving the original element, you are actually moving the placeholder. The original clicked element remains in place. When you release the visual placeholder, you are making the element visible and copying the information from the original element to the placeholder. The original element is deleted.
  
 
