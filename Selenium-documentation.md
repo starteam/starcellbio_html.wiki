@@ -1,8 +1,18 @@
-General
+# General
 * tests.py does not work with Firefox on selenium version 2.26.0 (i.e. one specified in requirements.txt) but does work with Chrome
 
 * tests.py works with Firefox on selenium version 2.35.0, but limited functionality 
 
 
-Mechanics of Sortable (required info for Selenium sortable testing)
-* A sortable list 
+
+# Mechanics of Sortable (required info for Selenium sortable testing)
+* A sortable list is classified with ui-sortable in tag. When an element is clicked and moved any amount of pixels in a sortable list, an automatic ui-sortable-placeholder, with no information and hidden visibility. While visually you are moving the original element, you are actually moving the placeholder. The original clicked element remains in place. When you release the visual placeholder, you are making the element visible and copying the information from the original element to the placeholder. The original element is deleted.
+ 
+
+
+##Tried Methods for Chrome Browser for Selenium 2.26.0 (didn't work)
+For all these elements I use s to refer to the original element and t to refer to the placeholder
+I am trying to move the first element of a list greater or equal to 2 to the end of the list.
+* click_and_hold s, move_by_offset (0,110), click t
+* click_and_hold s, move_by_offset (0, 5) , drag_and_drop_by_offset s 0,110
+* click_and_hold s, move_by_offset (0,5), drag_and_drop_by_offset t, 0, 110
