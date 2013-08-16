@@ -16,3 +16,4 @@ I am trying to move the first element of a list greater or equal to 2 to the end
 * click_and_hold s, move_by_offset (0,110), click t
 * click_and_hold s, move_by_offset (0, 5) , drag_and_drop_by_offset s 0,110
 * click_and_hold s, move_by_offset (0,5), drag_and_drop_by_offset t, 0, 110
+* ac.drag_and_drop_by_offset(s, 0,110).perform()
