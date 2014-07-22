@@ -35,6 +35,9 @@
 * FACS and Microscopy sections need to be developed, but framework is there. 
 * Remove icons for some of the "ADD" sections for textbox lists are not there or are there for all items, including the first. Distinguishing the first row and also adding the remove icons in some places needs to be done. 
 * Right now, Sign In and Not a Member creates errors when creating an account. Try Create a Student Account or Create an Instructor Account.
+* Allow instructor to add their own units to the concentration list
+* Group By functionality for Experiment Setup Page 3 (question 4)
+* Apply All functionality in Western Blot builder screens (lysate type, screens 3 and 4)
 
 # Items left for Notebook
 
@@ -48,3 +51,6 @@
 * STAR website design
 * Fixing Accessibility issues when feedback arrives
 * adding icons to the interface as needed 
+
+# Additional Notes
+* Since the collection times does not require a text edit field, it occurred to me that we don't need a drop down for units for the user for the duration and start time, since the time is not actually used in the logic (it is an arbitrary value associated with that protocol). So that could lighten up the top row for the experiment setup page that defines the treatment protocol values.
