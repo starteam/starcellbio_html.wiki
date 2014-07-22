@@ -7,6 +7,7 @@
 * Adding a new course and new assignment works.
 * Public and Private permissions are clearly defined in backend. 
 * All data for assignment is saved appropriately.
+* Instructor MainFrame (InstructorFrame.js) is fully finished for its parser for all the screens after WesternBlot
 
 # Items completed for Notebook
 
