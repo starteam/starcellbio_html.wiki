@@ -1,5 +1,7 @@
 pip install -r requirements.txt (found in starcellbio_html folder)
 
+install homebrew
+
 copy to virtual environment
 
 install pip, virtualenv, and virtualwrapper
