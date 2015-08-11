@@ -11,10 +11,10 @@ Project Details
 - Development site
 - Dropbox Folder
 - Evernote Notebook
-- `Project in Pivotal Tracker <https://www.pivotaltracker.com/n/projects/1342898>`_
-- `GitHub repository <https://github.com/starteam/starcellbio_html/>`_
-- `GitHub issue tracker <https://github.com/starteam/starcellbio_html/issues>`_
-- `Open Pull requests <https://github.com/starteam/starcellbio_html//pulls>`_
+- [Project in Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1342898)
+- [GitHub repository](https://github.com/starteam/starcellbio_html/)
+- [GitHub issue tracker](https://github.com/starteam/starcellbio_html/issues)
+- [Open Pull requests](https://github.com/starteam/starcellbio_html/pulls)
 - NSF issues
 - Assignment Builder issues  
 
