@@ -7,16 +7,16 @@ biology, experimental design, and analysis.
 Project Details
 ---------------
 
-- Production Site
-- Development site
+- [Production Site](https://starcellbio.mit.edu/)
+- [Development site](https://scbdev.odl.mit.edu/) (updates frequently)
 - Dropbox Folder
 - Evernote Notebook
 - [Project in Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1342898)
 - [GitHub repository](https://github.com/starteam/starcellbio_html/)
 - [GitHub issue tracker](https://github.com/starteam/starcellbio_html/issues)
 - [Open Pull requests](https://github.com/starteam/starcellbio_html/pulls)
-- NSF issues
-- Assignment Builder issues  
+- [NSF Milestone](https://github.com/starteam/starcellbio_html/milestones/NSF%20example%20exercises)
+- [Assignment Builder issues](https://github.com/starteam/starcellbio_html/milestones/Assignment%20Builder)  
 
 Status
 -------
