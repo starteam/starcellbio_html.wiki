@@ -20,7 +20,7 @@ Project Details
 
 Status
 -------
-- Working to complete NSF Sample exercises by the end of August
+- Completee NSF Sample exercises so they could be included in NSF report
 - One year no-cost extension to complete Assignment Builder
 
 Blockers
